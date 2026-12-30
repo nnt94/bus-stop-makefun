@@ -87,6 +87,26 @@
 // detail (windows that do not open, a hot afternoon) would
 // delay the punchline and explain a joke that already lands.
 //
+// Revision 1 (after the first local run, 172/280, and the
+// first commit): "the man in seat four" is how a passenger
+// would describe the culprit, not how the bus would. The
+// bus knows its own seats the way a landlord knows rooms,
+// so "seat four had just opened a tuna sandwich" gives the
+// seat the guilt and puts the judge inside the bus's head,
+// which is the first judging criterion. It also drops three
+// flat words before the smell arrives. One word is then
+// spent back on voice: "I saw you waving, honest," makes
+// the bus sheepish rather than smug, a bus caught in the
+// act and pleading its case, which reads funnier aloud than
+// a flat confession. Two endings were rejected here:
+// "...through three more red lights with the windows shut"
+// explains why the smell stays, which the word "sealed"
+// already does, and it steals the final-word punch from
+// "lights"; and "...for three more red lights" is weaker
+// than "through", which makes the forty of us endure each
+// light in turn. Final line: 169 characters, well inside
+// the 280 gate, one sentence, joke on the final words.
+//
 // This program is deterministic: no randomness, no clock, no
 // network, no input. It self-validates the gate contract
 // (single line, 1-280 characters, exactly one sentence-
@@ -99,7 +119,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const line =
-  "I saw you waving, but the man in seat four had just opened a tuna sandwich, and stopping would have sealed all forty of us in with that smell through three more red lights.";
+  "I saw you waving, honest, but seat four had just opened a tuna sandwich, and stopping would have sealed all forty of us in with that smell through three more red lights.";
 
 // Contract: one line, one sentence, 1-280 characters.
 if (line.includes("\n") || line.includes("\r")) {
